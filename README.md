@@ -1,0 +1,53 @@
+# Nike-DOS
+
+MSX-DOS 1 compatible system for MSX2, with a RAM disk, 80 columns and more commands. By Kim Rado (1987-88) and
+Ted Chary (1989). It began as a disassembly of MSX-DOS 1, and `COMMAND.COM` still has much of Microsoft's code.
+
+This repository has only the built files, on the [Releases](https://github.com/GarAlex/msx-nike-dos-bin/releases) page.
+
+| Version | COMMAND | |
+|---|---|---|
+| [3.48](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.48) | 1.22 | 2026. RAM in any slot, fixes. Tested only in the openMSX emulator so far |
+| [3.45](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.45) | 1.21 | The original. Needs RAM in slot 3-2, as in the Yamaha AX350II |
+
+## Install
+
+Copy `MSXDOS.SYS` and `COMMAND.COM` of the same version to a bootable MSX-DOS 1 diskette, in place of the files there.
+Use a spare diskette, and keep your old one.
+
+## RAM disk
+
+On a machine with one floppy drive and at least 128 KB of RAM, drive `C:` is in the last 64 KB of the memory mapper.
+`DISK 4 7` adds video memory, 172032 bytes in all, and erases what was on `C:`.
+
+With a 128 KB mapper, do not use it together with [Double Computer](https://github.com/GarAlex/msx-double-computer): both
+use the same memory. The large RAM disk with video memory conflicts with it on any machine.
+
+## Commands
+
+Besides the usual ones of MSX-DOS 1 (`DIR`, `COPY`, `TYPE`, `REN`, `DEL`, `DATE`, `TIME`, `MODE`, `FORMAT`, `BASIC` ...):
+
+| Command | |
+|---|---|
+| `HELP` | List of commands |
+| `COPY /F`, `DEL /F` | Do not ask about each file when the name has `*` or `?` |
+| `PRINT file` | Print a file |
+| `FREE [drive:]` | Free and used space |
+| `CLS`, `COLOR n k` | Clear the screen, set colors |
+| `KEY ON`, `KEY OFF`, `KEY n text` | Function keys |
+| `DISK n k` | Size of the RAM disk: n from 0 to 4 for RAM, k from 0 to 7 for video memory |
+| `BOOT drive:` | Drive to load `COMMAND.COM` from |
+| `SAVE`, `LOAD` | Keep function keys, colors and the `BOOT` drive in the boot sector of the diskette, and read them back |
+| `SET A`, `SET B` | 80 or 40 columns |
+| `SET C`, `SET D` | High speed (at the start), or normal interrupts as in MSX-DOS |
+| `SET E` | Reset the printer character table |
+
+If a program hangs, or its music or timer does not work, try `SET D` before it.
+
+## Changes in 3.48
+
+- The RAM can be in any slot.
+- No RAM disk when there is no spare memory for it (64 KB of RAM).
+- Programs that wait for an interrupt with `HALT` work at high speed.
+- `CONOUT` in the BIOS jump table returns with interrupts on, as in MSX-DOS.
+- `SAVE` writes nothing if the boot sector could not be read. `HELP` explains the letters of `SET`.
