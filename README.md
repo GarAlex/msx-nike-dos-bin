@@ -18,11 +18,12 @@ release is one ZIP with six files and a text file.
 
 | Version | COMMAND | |
 |---|---|---|
-| [3.60](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.60) | 1.30 | 2026. 3.53 with fixes: RAM in any slot, also with 64 KB. Tried in an emulator only |
+| [3.61](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.61) | 1.31 | 2026. `HELP` with all the commands, cursor in `NOTE` fixed. Works on a real Sanyo MSX2+ with 64 KB |
+| [3.60](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.60) | 1.30 | 2026. 3.53 with fixes: RAM in any slot, also with 64 KB |
 | [3.53](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.53) | 1.26 | 1992. The original files. Needs RAM in slot 3-2, as in the Russian Yamaha YIS-503IIIR and YIS-805/128R2 |
 
-Its COMMAND also has work by NSG (1990). More commands: `NOTE` (a page for notes in video memory), `BAS`, `RESET`; there is
-no `HELP`. `XALT.SYS` turns the screen off after a minute without a key; CTRL+GRAPH+SELECT turns this on or off.
+Its COMMAND also has work by NSG (1990). More commands: `NOTE` (a page for notes in video memory), `BAS`, `RESET`.
+`HELP` is only in 3.61. `XALT.SYS` turns the screen off after a minute without a key; CTRL+GRAPH+SELECT turns this on or off.
 
 The rest of this page is about 3.45 to 3.49.
 
