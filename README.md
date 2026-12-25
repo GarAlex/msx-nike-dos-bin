@@ -8,8 +8,8 @@ This repository has only the built files, on the [Releases](https://github.com/G
 | Version | COMMAND | |
 |---|---|---|
 | [3.49](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.49) | 1.23 | 2026. Drive `C:` in video memory, also with 64 KB of RAM. Works on a real Sanyo MSX2+ |
-| [3.48](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.48) | 1.22 | 2026. RAM in any slot, fixes. Works on a real Yamaha AX350II and a Sanyo MSX2+ |
-| [3.45](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.45) | 1.21 | The original. Needs RAM in slot 3-2, as in the Yamaha AX350II |
+| [3.48](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.48) | 1.22 | 2026. RAM in any slot, fixes. Works on a real Yamaha MSX2 and a Sanyo MSX2+ |
+| [3.45](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.45) | 1.21 | The original. Needs RAM in slot 3-2, as in the Russian Yamaha YIS-503IIIR and YIS-805/128R2 |
 
 ### Version by Rst7, with modules
 
@@ -19,7 +19,7 @@ release is one ZIP with six files and a text file.
 | Version | COMMAND | |
 |---|---|---|
 | [3.60](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.60) | 1.30 | 2026. 3.53 with fixes: RAM in any slot, also with 64 KB. Tried in an emulator only |
-| [3.53](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.53) | 1.26 | 1992. The original files. Needs RAM in slot 3-2, as in the Yamaha AX350II |
+| [3.53](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.53) | 1.26 | 1992. The original files. Needs RAM in slot 3-2, as in the Russian Yamaha YIS-503IIIR and YIS-805/128R2 |
 
 Its COMMAND also has work by NSG (1990). More commands: `NOTE` (a page for notes in video memory), `BAS`, `RESET`; there is
 no `HELP`. `XALT.SYS` turns the screen off after a minute without a key; CTRL+GRAPH+SELECT turns this on or off.
