@@ -18,12 +18,26 @@ release is one ZIP with six files and a text file.
 
 | Version | COMMAND | |
 |---|---|---|
+| [3.62](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.62) | 1.32 | 2026. Drive `C:` up to 952 KB with a memory mapper, screen restored after `BASIC`. Works on a real Sanyo MSX2+ with 64 KB, 512 KB and 1 MB |
 | [3.61](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.61) | 1.31 | 2026. `HELP` with all the commands, cursor in `NOTE` fixed. Works on a real Sanyo MSX2+ with 64 KB |
 | [3.60](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.60) | 1.30 | 2026. 3.53 with fixes: RAM in any slot, also with 64 KB |
 | [3.53](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.53) | 1.26 | 1992. The original files. Needs RAM in slot 3-2, as in the Russian Yamaha YIS-503IIIR and YIS-805/128R2 |
 
 Its COMMAND also has work by NSG (1990). More commands: `NOTE` (a page for notes in video memory), `BAS`, `RESET`.
-`HELP` is only in 3.61. `XALT.SYS` turns the screen off after a minute without a key; CTRL+GRAPH+SELECT turns this on or off.
+`HELP` is in 3.61 and 3.62. `XALT.SYS` turns the screen off after a minute without a key; CTRL+GRAPH+SELECT turns this on or off.
+
+In 3.62 the size of drive `C:` depends on the memory mapper and is chosen at each start:
+
+| Mapper | `DISK` shows | Free on `C:` |
+|---|---|---|
+| none or 64 KB | 0 7 | 109 KB, in video memory |
+| 128 KB | 4 7 | 168 KB, also in video memory |
+| 256 KB | 12 0 | 188 KB |
+| 512 KB | 28 0 | 444 KB |
+| 1 MB and more | 60 0 | 952 KB |
+
+`DISK n k` changes it and erases `C:`: n blocks of 16 KB in RAM, k in video memory. Programs that use the mapper themselves,
+like Double Computer, can overwrite the files.
 
 The rest of this page is about 3.45 to 3.49.
 
