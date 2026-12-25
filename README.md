@@ -7,7 +7,8 @@ This repository has only the built files, on the [Releases](https://github.com/G
 
 | Version | COMMAND | |
 |---|---|---|
-| [3.48](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.48) | 1.22 | 2026. RAM in any slot, fixes. Tested only in the openMSX emulator so far |
+| [3.49](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.49) | 1.23 | 2026. Drive `C:` in video memory, also with 64 KB of RAM. Works on a real Sanyo MSX2+ |
+| [3.48](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.48) | 1.22 | 2026. RAM in any slot, fixes. Works on a real Yamaha AX350II and a Sanyo MSX2+ |
 | [3.45](https://github.com/GarAlex/msx-nike-dos-bin/releases/tag/v3.45) | 1.21 | The original. Needs RAM in slot 3-2, as in the Yamaha AX350II |
 
 ## Install
@@ -19,6 +20,10 @@ Use a spare diskette, and keep your old one.
 
 On a machine with one floppy drive and at least 128 KB of RAM, drive `C:` is in the last 64 KB of the memory mapper.
 `DISK 4 7` adds video memory, 172032 bytes in all, and erases what was on `C:`.
+
+With 64 KB of RAM there is no drive `C:` at the start. `DISK 0 7` makes one of 112 KB in video memory (3.49). The command
+can be in `AUTOEXEC.BAT`. Programs that use the graphics screens can overwrite files in video memory, and a program that
+starts DOS again leaves `C:` empty.
 
 With a 128 KB mapper, do not use it together with [Double Computer](https://github.com/GarAlex/msx-double-computer): both
 use the same memory. The large RAM disk with video memory conflicts with it on any machine.
@@ -43,6 +48,11 @@ Besides the usual ones of MSX-DOS 1 (`DIR`, `COPY`, `TYPE`, `REN`, `DEL`, `DATE`
 | `SET E` | Reset the printer character table |
 
 If a program hangs, or its music or timer does not work, try `SET D` before it.
+
+## Changes in 3.49
+
+- `DISK 0 k` makes drive `C:` in video memory only, k x 16 KB. It works with 64 KB of RAM too.
+- `DISK` shows the size after a change.
 
 ## Changes in 3.48
 
